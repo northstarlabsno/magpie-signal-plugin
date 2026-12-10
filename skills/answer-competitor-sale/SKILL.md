@@ -26,5 +26,5 @@ Every date, percentage and price comes from a tool result. Where history is shor
 
 ## When the tools are missing or empty
 
-- No `magpie_*` tools: the Magpie connector isn't connected. In Claude Code, run `/mcp` and sign in to `magpie`. In Claude, connect Magpie Signal under Settings, Connectors. In OpenClaw, run `openclaw mcp add magpie --url https://api.magpiesignal.com/mcp --transport streamable-http --auth oauth`, then `openclaw mcp login magpie`. Accounts start at https://magpiesignal.com with a free trial.
+- No `magpie_*` tools means the Magpie Signal connector isn't connected or signed in. Ask the user to connect Magpie Signal in their connector or MCP settings and sign in with their Magpie Signal account. New accounts start with a free trial.
 - No competitor sale running: say so and describe the most recent one instead.
