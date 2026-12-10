@@ -13,8 +13,8 @@ Magpie Signal records what competitor online stores do every day: prices and the
 In Claude Code:
 
 ```
-/plugin marketplace add northstarlabsno/magpie-signal-plugin
-/plugin install magpie-signal@magpie-signal
+/plugin marketplace add https://magpiesignal.com/claude-plugin.json
+/plugin install magpie-signal@magpie
 ```
 
 Then run `/mcp`, choose `magpie` and sign in with your Magpie account. Accounts start at https://magpiesignal.com with a free trial.
