@@ -1,0 +1,15 @@
+{
+  "name": "magpie-signal",
+  "owner": {
+    "name": "Magpie Signal",
+    "email": "help@magpiesignal.com"
+  },
+  "plugins": [
+    {
+      "name": "magpie-signal",
+      "source": "./",
+      "description": "Competitor online stores' prices, sales, emails and ads, read each day, with skills to answer a sale, brief the week and check any store."
+    }
+  ],
+  "description": "The Magpie Signal plugin for Claude Code."
+}

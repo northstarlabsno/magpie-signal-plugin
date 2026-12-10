@@ -1,0 +1,23 @@
+{
+  "name": "magpie-signal",
+  "displayName": "Magpie Signal",
+  "version": "1.0.0",
+  "description": "Competitor online stores' prices, sales, emails and ads, read each day, with skills to answer a sale, brief the week and check any store.",
+  "author": {
+    "name": "Magpie Signal",
+    "email": "help@magpiesignal.com",
+    "url": "https://magpiesignal.com"
+  },
+  "homepage": "https://magpiesignal.com/features/competitor-tracking-in-claude-and-chatgpt",
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "competitors",
+    "pricing",
+    "promotions",
+    "shopify",
+    "marketing"
+  ],
+  "privacyPolicyUrl": "https://magpiesignal.com/privacy",
+  "icon": ".claude-plugin/icon.png"
+}
