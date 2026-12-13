@@ -14,7 +14,7 @@ These tools work on any public online store, tracked or not. Each call uses Magp
 | Banner, codes, free-shipping threshold, policies, recent sales | `magpie_brand_offers` | 1 |
 | Product titles and feed quality for Google Shopping and AI shopping agents | `magpie_catalog_audit` | 2 |
 | How it compares with its category | `magpie_category_benchmarks` | 1 |
-| Full live audit: discounts, banner, stack, CRO score, AI shopping readiness | `magpie_live_audit` | 5 |
+| Full live audit: discounts, banner, stack, CRO score, AI shopping readiness | `magpie_live_audit` | 10 |
 | A list of up to 50 domains | `magpie_batch_enrich` | 1 per match |
 
 Use `magpie_live_audit` when the user asks for an audit, a CRO review or "everything", or when a 1-credit lookup returns nothing for the domain.
